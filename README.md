@@ -208,6 +208,9 @@ If you use this code, please cite the associated paper:
 }
 ```
 
+The citation will be updated with the official publication metadata once the
+paper is formally published.
+
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE).
