@@ -6,6 +6,8 @@ Mechatronics / AIM 2026 Focused Section paper:
 > Integrated Shape-Force Estimation for Continuum Robots: A Virtual-Work and
 > Polynomial-Curvature Framework
 
+Authors: Guoqing Zhang, Zihan Chen, and Long Wang
+
 Repository URL:
 https://github.com/Guoqingzhangwade/continuum-shapeforce-pck
 
@@ -198,23 +200,12 @@ above, not as a full reproduction package for every manuscript result.
 If you use this code, please cite the associated paper:
 
 ```bibtex
-@article{zhang2026integrated,
-  title   = {Integrated Shape-Force Estimation for Continuum Robots: A Virtual-Work and Polynomial-Curvature Framework},
-  author  = {Zhang, Guoqing},
-  journal = {IEEE/ASME Transactions on Mechatronics},
-  year    = {2026},
-  note    = {To appear}
+@article{zhang2025integrated,
+  title={Integrated Shape-Force Estimation for Continuum Robots: A Virtual-Work and Polynomial-Curvature Framework},
+  author={Zhang, Guoqing and Chen, Zihan and Wang, Long},
+  journal={arXiv preprint arXiv:2501.05418},
+  year={2025}
 }
-```
-
-Please update the citation with the final author list, DOI, volume, issue,
-pages, and publication date once they are assigned by the publisher.
-
-For the paper footnote:
-
-```latex
-The open-source implementation is available at:
-\url{https://github.com/Guoqingzhangwade/continuum-shapeforce-pck}.
 ```
 
 ## License
