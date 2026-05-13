@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "continuum-shapeforce-pck"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Guoqing
+abstract: "Open-source Python implementation of polynomial-curvature shape representation and virtual-work-based force estimation for continuum robots."
+license: MIT
+repository-code: "https://github.com/Guoqingzhangwade/continuum-shapeforce-pck"
+url: "https://github.com/Guoqingzhangwade/continuum-shapeforce-pck"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zhang
+      given-names: Guoqing
+  title: "Integrated Shape-Force Estimation for Continuum Robots: A Virtual-Work and Polynomial-Curvature Framework"
+  journal: "IEEE/ASME Transactions on Mechatronics"
+  year: 2026
+  notes: "To appear."

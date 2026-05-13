@@ -1,0 +1,46 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private or unpublished data
+raw_data/
+private_data/
+backup/
+old/
+deprecated/
+
+# Large/local binary artifacts
+*.mp4
+*.avi
+*.mov
+*.zip
+*.pkl
+*.mat
+
+# Generated outputs
+outputs/
+temp/
+*.log
+shape_table.csv
+force_table.csv
+shape_overall_mae.csv
+summary.pdf
+summary.png
+summary.svg
+sim_estimation_results_overview*.pdf
